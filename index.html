@@ -1040,11 +1040,7 @@ function resetApp(){
 
 /* ---------- INIT ---------- */
 (function init(){
-  if(localStorage.getItem(ONBOARD_KEY)){
-    goTo('home');
-  } else {
-    goTo('onboarding');
-  }
+  goTo('onboarding');
 })();
 </script>
 </body>
