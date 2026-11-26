@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>נעים מאד — לסגור מה שנשאר פתוח</title>
+<title>נעים מאד - לסגור מה שנשאר פתוח</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -331,7 +331,7 @@
   <!-- INFO / RESET MODAL -->
   <div id="modal-overlay" style="display:none; position:fixed; inset:0; background:rgba(43,43,38,.45); z-index:50; align-items:center; justify-content:center; padding:24px;">
     <div style="background:var(--card); border-radius:var(--radius); padding:24px; max-width:340px; box-shadow:var(--shadow);">
-      <p style="font-size:14px; line-height:1.7; margin-bottom:20px;">כל הנתונים נשמרים רק במכשיר שלך, ולא נשלחים לשום מקום.</p>
+      <p style="font-size:14px; line-height:1.7; margin-bottom:20px;">התיקים נשמרים רק במכשיר שלך. התיאורים שאתה כותב נשלחים לעיבוד בינה מלאכותית כדי לקבל תשובה, ולא נשמרים אצלנו.</p>
       <p style="font-size:13px; line-height:1.7; color:var(--ink-soft); margin-bottom:20px;">אפשר לאפס את כל הנתונים ולהתחיל ממסך הפתיחה מחדש (לצורך בדיקה).</p>
       <button class="btn" style="background:var(--warn); margin-bottom:10px;" onclick="resetApp()">איפוס כל הנתונים</button>
       <button class="btn btn-ghost" onclick="closeModal()">סגירה</button>
@@ -352,7 +352,18 @@
       <p style="font-size:14px; line-height:1.75; margin-bottom:14px;">משם, שלוש דרכי פעולה מוחשיות, כולל האפשרות הכי כנה מכולן: לא לעשות כלום, מה שכמובן גובה מחיר. הכל גלוי.</p>
       <p style="font-size:14px; line-height:1.75; margin-bottom:14px;">ולפני שממש עושים, אפשר לתרגל את הרגע עצמו בשיחה קצרה שבה הבינה המלאכותית מגלמת את הצד השני, כדי לגלות שהוא כמעט תמיד קל בהרבה ממה שדמיינתם.</p>
       <p style="font-size:14px; line-height:1.75; margin-bottom:20px;">בסוף התהליך, האפליקציה עשויה להראות לכם משהו שאי אפשר לראות לבד: כמה מהחששות שלכם היו גדולים בהרבה מהמציאות.</p>
-      <p style="font-size:12px; line-height:1.6; color:var(--ink-soft); margin-bottom:16px;">האפליקציה ניתנת כמות שהיא, ללא כל אחריות. השימוש בה ובתוצריה על אחריות המשתמש בלבד.</p>
+      <details style="margin-bottom:16px; background:var(--paper); border-radius:10px; padding:10px 14px;">
+        <summary style="font-size:12.5px; font-weight:700; color:var(--ink-soft); cursor:pointer;">אי-אחריות ותנאי שימוש</summary>
+        <div style="font-size:12px; line-height:1.7; color:var(--ink-soft); margin-top:10px;">
+          <p style="margin-bottom:8px;">האפליקציה ניתנת כמות שהיא (AS IS), ללא כל אחריות, מפורשת או משתמעת, לרבות לדיוק, לאמינות, להתאמה למטרה מסוימת או לזמינות רציפה. היא עשויה להשתנות, להיפסק או לטעות בכל עת.</p>
+          <p style="margin-bottom:8px;"><b>זו אינה טיפול, ייעוץ או אבחון.</b> האפליקציה אינה פסיכולוג, מטפל, רופא, עורך דין או יועץ מוסמך מכל סוג, ואינה תחליף לאיש מקצוע. ההערכות, העוצמות והזוויות שהיא מציעה הן פרי בינה מלאכותית, עלולות להיות שגויות, חלקיות או לא מתאימות לכם, והן אינן אמת מוחלטת על מה שהצד השני חושב או מרגיש.</p>
+          <p style="margin-bottom:8px;">ההצעות, הנוסחים וחדר החזרות הם רעיונות בלבד. אין שום ערובה שהם ישיגו תוצאה כלשהי, ושיחה אמיתית תתנהל אחרת מהתרגול. כל פעולה, הודעה או החלטה שתבחרו לעשות הן שלכם בלבד, ועל אחריותכם הבלעדית, כולל כל השלכה על מערכות יחסים, על עבודה או על כל תחום אחר.</p>
+          <p style="margin-bottom:8px;">בהיקף המרבי המותר על פי דין, יוצרי האפליקציה ומפעיליה לא יישאו באחריות לכל נזק, ישיר או עקיף, נפשי, חברתי, כלכלי או אחר, שייגרם מהשימוש בה או מהסתמכות עליה.</p>
+          <p style="margin-bottom:8px;"><b>האפליקציה הוצגה בכנס לשכת המאמנים כדוגמה בלבד.</b> ללשכת המאמנים, למארגני הכנס, לצוות הלשכה, לחבריה ולמשתתפי הכנס אין כל קשר לפיתוח האפליקציה, לתפעולה או לתוכנה, והם לא אישרו אותה ואינם אחראים לה בשום אופן. ככל שקיימת אחריות כלשהי, היא חלה על יוצר האפליקציה בלבד.</p>
+          <p style="margin-bottom:8px;">התיאורים שאתם כותבים נשלחים לעיבוד אצל ספק הבינה המלאכותית (Anthropic, קלוד) כדי לקבל תשובה. התיקים עצמם נשמרים במכשיר שלכם בלבד. אל תכתבו שמות מלאים, פרטים מזהים או מידע רגיש. מחיקת נתוני הדפדפן או איפוס האפליקציה ימחקו את התיקים ללא אפשרות שחזור.</p>
+          <p>אם אתם במצוקה נפשית ממשית, פנו לאיש מקצוע או לגורם תמיכה. בישראל: ער"ן, קו 1201, זמין 24 שעות. במצב חירום, מד"א 101.</p>
+        </div>
+      </details>
       <button class="btn btn-ghost" onclick="closeAbout()">סגירה</button>
     </div>
   </div>
